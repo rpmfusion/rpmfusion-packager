@@ -1,6 +1,6 @@
 Name:           rpmfusion-packager
 Version:        0.7.2
-Release:        13%{?dist}
+Release:        14%{?dist}
 Summary:        Tools for setting up a rpmfusion maintainer environment
 
 License:        GPLv2+
@@ -80,6 +80,9 @@ autoreconf -i
 %{python3_sitelib}/rpmfusion_cert
 
 %changelog
+* Tue Jun 09 2026 Leigh Scott <leigh123linux@gmail.com> - 0.7.2-14
+- Rebuild for python-3.15
+
 * Mon Feb 02 2026 RPM Fusion Release Engineering <sergiomb@rpmfusion.org> - 0.7.2-13
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_44_Mass_Rebuild
 
